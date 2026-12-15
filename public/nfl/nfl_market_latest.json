@@ -2,15 +2,15 @@
   "feed": "nfl_market_latest",
   "version": 1,
   "season": 2026,
-  "week": 14,
-  "published_at": "2026-12-15T01:11:31Z",
-  "data_as_of": "2026-12-15T01:11:13Z",
+  "week": 15,
+  "published_at": "2026-12-15T01:21:33Z",
+  "data_as_of": "2026-12-15T01:21:15Z",
   "gate": {
-    "numbers_published": true,
-    "reason": null,
-    "reason_label": null,
+    "numbers_published": false,
+    "reason": "no_run",
+    "reason_label": "No numbers have been generated for this week yet.",
     "override": null,
-    "checked_at": "2026-12-15T01:11:31Z"
+    "checked_at": "2026-12-15T01:21:33Z"
   },
   "thresholds": {
     "edge_lead": 2.0,
@@ -21,48 +21,166 @@
     "state": "aging",
     "age_state": "asserted",
     "values_as_of": "2026-12-12T02:09:52Z",
-    "age_hours": 71.03,
+    "age_hours": 71.19,
     "age_label": "3.0 days",
     "actionable": true,
     "max_age_hours": 72
   },
   "counts": {
-    "games": 15,
-    "with_number": 1,
-    "flagged": 1,
-    "with_steam": 1
+    "games": 16,
+    "with_number": 0,
+    "flagged": 0,
+    "with_steam": 16
   },
   "features": {
     "kalshi": true
   },
   "games": [
     {
-      "game_id": "2026-14-MIN-NE",
+      "game_id": "2026-15-SF-LAC",
       "season": 2026,
-      "week": 14,
-      "away": "MIN",
-      "home": "NE",
-      "away_team": "Minnesota Vikings",
-      "home_team": "New England Patriots",
-      "kickoff": "2026-12-11T01:16:08Z",
+      "week": 15,
+      "away": "SF",
+      "home": "LAC",
+      "away_team": "San Francisco 49ers",
+      "home_team": "Los Angeles Chargers",
+      "kickoff": "2026-12-18T01:15:00Z",
       "neutral_site": false,
       "venue": null,
       "consensus": {
-        "home_margin": -1.5,
-        "spread_home": 1.5,
+        "home_margin": -11.0,
+        "spread_home": 11.0,
         "books": 13,
-        "opened_home_margin": -5.5,
+        "opened_home_margin": -13.0,
         "open_books": 13,
-        "move": 4.0,
-        "move_toward": "NE",
-        "observed_at": "2026-12-11T04:29:02Z"
+        "move": 2.0,
+        "move_toward": "LAC",
+        "observed_at": "2026-12-15T01:21:15Z"
       },
       "bd_number": null,
       "bd_number_absent": {
-        "reason": "game_started"
+        "reason": "no_run"
       },
       "edge": null,
-      "steam": [],
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 6,
+          "direction": "LAC",
+          "direction_label": "toward LAC",
+          "avg_move": 0.71,
+          "window": {
+            "first_move_at": "2026-12-14T18:00:30Z",
+            "last_move_at": "2026-12-14T18:26:09Z",
+            "minutes": 25.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "SF",
+          "direction_label": "toward SF",
+          "avg_move": 0.67,
+          "window": {
+            "first_move_at": "2026-12-14T17:14:24Z",
+            "last_move_at": "2026-12-14T17:14:36Z",
+            "minutes": 0.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 14,
+          "direction": "LAC",
+          "direction_label": "toward LAC",
+          "avg_move": 0.71,
+          "window": {
+            "first_move_at": "2026-12-14T16:33:35Z",
+            "last_move_at": "2026-12-14T17:19:04Z",
+            "minutes": 45.5
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 4,
+          "direction": "LAC",
+          "direction_label": "toward LAC",
+          "avg_move": 0.6,
+          "window": {
+            "first_move_at": "2026-12-14T12:29:22Z",
+            "last_move_at": "2026-12-14T12:55:03Z",
+            "minutes": 25.7
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "LAC",
+          "direction_label": "toward LAC",
+          "avg_move": 0.67,
+          "window": {
+            "first_move_at": "2026-12-14T05:22:11Z",
+            "last_move_at": "2026-12-14T05:51:24Z",
+            "minutes": 29.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 4,
+          "direction": "LAC",
+          "direction_label": "toward LAC",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T03:45:54Z",
+            "last_move_at": "2026-12-14T03:46:25Z",
+            "minutes": 0.5
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 5,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 1.0,
+          "window": {
+            "first_move_at": "2026-12-14T16:38:07Z",
+            "last_move_at": "2026-12-14T17:00:01Z",
+            "minutes": 21.9
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 1.33,
+          "window": {
+            "first_move_at": "2026-12-14T16:03:44Z",
+            "last_move_at": "2026-12-14T16:08:30Z",
+            "minutes": 4.8
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 4,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T12:53:58Z",
+            "last_move_at": "2026-12-14T13:10:17Z",
+            "minutes": 16.3
+          },
+          "slice_hours": 24
+        }
+      ],
       "rating_age": {
         "home_days": null,
         "away_days": null,
@@ -70,1099 +188,22 @@
       },
       "kalshi": {
         "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC10MINNE",
+        "event_ticker": "KXNFLSPREAD-26DEC17SFLAC",
         "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
+        "observed_at": "2026-12-15T01:21:33Z",
         "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
           "minutes": 30.0
         },
         "volume": {
-          "notional_usd_total": 49526600.0,
-          "contracts_total": 49526600,
+          "notional_usd_total": 1086400.0,
+          "contracts_total": 1086400,
           "trades_total": null,
           "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 1.0,
-          "away_percent": 99.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-11T04:18:27Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC10MINNE-NE",
-          "away_ticker": "KXNFLGAME-26DEC10MINNE-MIN"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-TEN-DET",
-      "season": 2026,
-      "week": 14,
-      "away": "TEN",
-      "home": "DET",
-      "away_team": "Tennessee Titans",
-      "home_team": "Detroit Lions",
-      "kickoff": "2026-12-13T18:02:28Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": 7.5,
-        "spread_home": -7.5,
-        "books": 13,
-        "opened_home_margin": 10.0,
-        "open_books": 13,
-        "move": -2.5,
-        "move_toward": "TEN",
-        "observed_at": "2026-12-13T21:13:53Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13TENDET",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 4916700.0,
-          "contracts_total": 4916700,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 99.0,
-          "away_percent": 1.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-13T21:03:51Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13TENDET-DET",
-          "away_ticker": "KXNFLGAME-26DEC13TENDET-TEN"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-ATL-CLE",
-      "season": 2026,
-      "week": 14,
-      "away": "ATL",
-      "home": "CLE",
-      "away_team": "Atlanta Falcons",
-      "home_team": "Cleveland Browns",
-      "kickoff": "2026-12-13T18:02:29Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": 13.5,
-        "spread_home": -13.5,
-        "books": 13,
-        "opened_home_margin": 1.5,
-        "open_books": 13,
-        "move": 12.0,
-        "move_toward": "CLE",
-        "observed_at": "2026-12-13T21:13:53Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13ATLCLE",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 4225000.0,
-          "contracts_total": 4225000,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 99.0,
-          "away_percent": 1.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-13T21:04:01Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13ATLCLE-CLE",
-          "away_ticker": "KXNFLGAME-26DEC13ATLCLE-ATL"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-HOU-WAS",
-      "season": 2026,
-      "week": 14,
-      "away": "HOU",
-      "home": "WAS",
-      "away_team": "Houston Texans",
-      "home_team": "Washington Commanders",
-      "kickoff": "2026-12-13T18:02:31Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": -2.5,
-        "spread_home": 2.5,
-        "books": 13,
-        "opened_home_margin": -2.5,
-        "open_books": 13,
-        "move": 0.0,
-        "move_toward": null,
-        "observed_at": "2026-12-13T21:23:54Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13HOUWAS",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 7765900.0,
-          "contracts_total": 7765900,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 99.0,
-          "away_percent": 1.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-13T21:09:02Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13HOUWAS-WAS",
-          "away_ticker": "KXNFLGAME-26DEC13HOUWAS-HOU"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-DEN-NYJ",
-      "season": 2026,
-      "week": 14,
-      "away": "DEN",
-      "home": "NYJ",
-      "away_team": "Denver Broncos",
-      "home_team": "New York Jets",
-      "kickoff": "2026-12-13T18:02:33Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": -1.5,
-        "spread_home": 1.5,
-        "books": 13,
-        "opened_home_margin": -3.5,
-        "open_books": 13,
-        "move": 2.0,
-        "move_toward": "NYJ",
-        "observed_at": "2026-12-13T21:33:54Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13DENNYJ",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 18571500.0,
-          "contracts_total": 18571500,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 1.0,
-          "away_percent": 99.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-13T21:24:09Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13DENNYJ-NYJ",
-          "away_ticker": "KXNFLGAME-26DEC13DENNYJ-DEN"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-IND-PHI",
-      "season": 2026,
-      "week": 14,
-      "away": "IND",
-      "home": "PHI",
-      "away_team": "Indianapolis Colts",
-      "home_team": "Philadelphia Eagles",
-      "kickoff": "2026-12-13T18:02:40Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": -26.5,
-        "spread_home": 26.5,
-        "books": 13,
-        "opened_home_margin": 4.0,
-        "open_books": 13,
-        "move": -30.5,
-        "move_toward": "IND",
-        "observed_at": "2026-12-13T21:03:52Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13INDPHI",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 4795900.0,
-          "contracts_total": 4795900,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 1.0,
-          "away_percent": 99.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-13T20:48:04Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13INDPHI-PHI",
-          "away_ticker": "KXNFLGAME-26DEC13INDPHI-IND"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-NO-CAR",
-      "season": 2026,
-      "week": 14,
-      "away": "NO",
-      "home": "CAR",
-      "away_team": "New Orleans Saints",
-      "home_team": "Carolina Panthers",
-      "kickoff": "2026-12-13T18:02:41Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": 17.5,
-        "spread_home": -17.5,
-        "books": 13,
-        "opened_home_margin": 6.5,
-        "open_books": 13,
-        "move": 11.0,
-        "move_toward": "CAR",
-        "observed_at": "2026-12-13T21:23:54Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13NOCAR",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 5204200.0,
-          "contracts_total": 5204200,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 99.0,
-          "away_percent": 1.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-13T21:13:59Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13NOCAR-CAR",
-          "away_ticker": "KXNFLGAME-26DEC13NOCAR-NO"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-KC-CIN",
-      "season": 2026,
-      "week": 14,
-      "away": "KC",
-      "home": "CIN",
-      "away_team": "Kansas City Chiefs",
-      "home_team": "Cincinnati Bengals",
-      "kickoff": "2026-12-13T18:02:49Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": 2.5,
-        "spread_home": -2.5,
-        "books": 13,
-        "opened_home_margin": 1.5,
-        "open_books": 13,
-        "move": 1.0,
-        "move_toward": "CIN",
-        "observed_at": "2026-12-13T21:23:54Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13KCCIN",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 26159000.0,
-          "contracts_total": 26159000,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 99.0,
-          "away_percent": 1.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-13T21:08:56Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13KCCIN-CIN",
-          "away_ticker": "KXNFLGAME-26DEC13KCCIN-KC"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-CHI-MIA",
-      "season": 2026,
-      "week": 14,
-      "away": "CHI",
-      "home": "MIA",
-      "away_team": "Chicago Bears",
-      "home_team": "Miami Dolphins",
-      "kickoff": "2026-12-13T18:02:51Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": -6.5,
-        "spread_home": 6.5,
-        "books": 13,
-        "opened_home_margin": -16.5,
-        "open_books": 13,
-        "move": 10.0,
-        "move_toward": "MIA",
-        "observed_at": "2026-12-13T21:23:54Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13CHIMIA",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 19490200.0,
-          "contracts_total": 19490200,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 1.0,
-          "away_percent": 99.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-13T21:14:00Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13CHIMIA-MIA",
-          "away_ticker": "KXNFLGAME-26DEC13CHIMIA-CHI"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-TB-BAL",
-      "season": 2026,
-      "week": 14,
-      "away": "TB",
-      "home": "BAL",
-      "away_team": "Tampa Bay Buccaneers",
-      "home_team": "Baltimore Ravens",
-      "kickoff": "2026-12-13T18:02:54Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": 4.5,
-        "spread_home": -4.5,
-        "books": 13,
-        "opened_home_margin": 2.0,
-        "open_books": 13,
-        "move": 2.5,
-        "move_toward": "BAL",
-        "observed_at": "2026-12-13T21:33:54Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13TBBAL",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 10146200.0,
-          "contracts_total": 10146200,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 1.0,
-          "away_percent": 99.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-13T21:24:05Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13TBBAL-BAL",
-          "away_ticker": "KXNFLGAME-26DEC13TBBAL-TB"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-LAC-LV",
-      "season": 2026,
-      "week": 14,
-      "away": "LAC",
-      "home": "LV",
-      "away_team": "Los Angeles Chargers",
-      "home_team": "Las Vegas Raiders",
-      "kickoff": "2026-12-13T21:05:44Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": -22.5,
-        "spread_home": 22.5,
-        "books": 13,
-        "opened_home_margin": 3.5,
-        "open_books": 13,
-        "move": -26.0,
-        "move_toward": "LAC",
-        "observed_at": "2026-12-14T00:22:10Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13LACLV",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 12198700.0,
-          "contracts_total": 12198700,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 1.0,
-          "away_percent": 99.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-14T00:07:11Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13LACLV-LV",
-          "away_ticker": "KXNFLGAME-26DEC13LACLV-LAC"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-LA-SF",
-      "season": 2026,
-      "week": 14,
-      "away": "LA",
-      "home": "SF",
-      "away_team": "Los Angeles Rams",
-      "home_team": "San Francisco 49ers",
-      "kickoff": "2026-12-13T21:26:19Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": 14.5,
-        "spread_home": -14.5,
-        "books": 13,
-        "opened_home_margin": 4.0,
-        "open_books": 13,
-        "move": 10.5,
-        "move_toward": "SF",
-        "observed_at": "2026-12-14T00:32:11Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13LARSF",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 18257100.0,
-          "contracts_total": 18257100,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 99.0,
-          "away_percent": 1.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-14T00:17:08Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13LARSF-SF",
-          "away_ticker": "KXNFLGAME-26DEC13LARSF-LAR"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-NYG-SEA",
-      "season": 2026,
-      "week": 14,
-      "away": "NYG",
-      "home": "SEA",
-      "away_team": "New York Giants",
-      "home_team": "Seattle Seahawks",
-      "kickoff": "2026-12-13T21:26:19Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": 27.5,
-        "spread_home": -27.5,
-        "books": 13,
-        "opened_home_margin": 7.0,
-        "open_books": 13,
-        "move": 20.5,
-        "move_toward": "SEA",
-        "observed_at": "2026-12-14T00:42:12Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13NYGSEA",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 14387700.0,
-          "contracts_total": 14387700,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 99.0,
-          "away_percent": 1.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-14T00:32:12Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13NYGSEA-SEA",
-          "away_ticker": "KXNFLGAME-26DEC13NYGSEA-NYG"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-BUF-GB",
-      "season": 2026,
-      "week": 14,
-      "away": "BUF",
-      "home": "GB",
-      "away_team": "Buffalo Bills",
-      "home_team": "Green Bay Packers",
-      "kickoff": "2026-12-14T01:22:57Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": -2.5,
-        "spread_home": 2.5,
-        "books": 13,
-        "opened_home_margin": -2.5,
-        "open_books": 13,
-        "move": 0.0,
-        "move_toward": null,
-        "observed_at": "2026-12-14T04:52:32Z"
-      },
-      "bd_number": null,
-      "bd_number_absent": {
-        "reason": "game_started"
-      },
-      "edge": null,
-      "steam": [],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC13BUFGB",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 92037600.0,
-          "contracts_total": 92037600,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 0,
-          "contracts_window": 0,
-          "trades_window": 0,
-          "markets_window": []
-        },
-        "most_active_strike": null,
-        "h2h_implied": {
-          "state": "observed",
-          "home_percent": 1.0,
-          "away_percent": 99.0,
-          "basis": "last_trade",
-          "priced_at": "2026-12-14T04:42:22Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC13BUFGB-GB",
-          "away_ticker": "KXNFLGAME-26DEC13BUFGB-BUF"
-        },
-        "strikes": []
-      }
-    },
-    {
-      "game_id": "2026-14-PIT-JAX",
-      "season": 2026,
-      "week": 14,
-      "away": "PIT",
-      "home": "JAX",
-      "away_team": "Pittsburgh Steelers",
-      "home_team": "Jacksonville Jaguars",
-      "kickoff": "2026-12-15T01:18:00Z",
-      "neutral_site": false,
-      "venue": null,
-      "consensus": {
-        "home_margin": 5.5,
-        "spread_home": -5.5,
-        "books": 13,
-        "opened_home_margin": 6.5,
-        "open_books": 13,
-        "move": -1.0,
-        "move_toward": "PIT",
-        "observed_at": "2026-12-15T01:11:13Z"
-      },
-      "bd_number": {
-        "home_margin": 4.295,
-        "home_field": 1.5,
-        "run_id": 50
-      },
-      "bd_number_absent": null,
-      "edge": {
-        "value": -2.21,
-        "favours": "PIT",
-        "band": "edge_2_0",
-        "flagged": true,
-        "contested": false,
-        "market_moved_against": 0.0
-      },
-      "steam": [
-        {
-          "market": "spreads",
-          "books_moved": 6,
-          "direction": "PIT",
-          "direction_label": "toward PIT",
-          "avg_move": 0.58,
-          "window": {
-            "first_move_at": "2026-12-14T23:43:11Z",
-            "last_move_at": "2026-12-14T23:53:40Z",
-            "minutes": 10.5
-          },
-          "slice_hours": 24
-        },
-        {
-          "market": "spreads",
-          "books_moved": 4,
-          "direction": "PIT",
-          "direction_label": "toward PIT",
-          "avg_move": 0.5,
-          "window": {
-            "first_move_at": "2026-12-14T21:21:10Z",
-            "last_move_at": "2026-12-14T21:44:35Z",
-            "minutes": 23.4
-          },
-          "slice_hours": 24
-        },
-        {
-          "market": "spreads",
-          "books_moved": 5,
-          "direction": "PIT",
-          "direction_label": "toward PIT",
-          "avg_move": 0.7,
-          "window": {
-            "first_move_at": "2026-12-14T17:45:40Z",
-            "last_move_at": "2026-12-14T18:16:32Z",
-            "minutes": 30.9
-          },
-          "slice_hours": 24
-        },
-        {
-          "market": "spreads",
-          "books_moved": 4,
-          "direction": "PIT",
-          "direction_label": "toward PIT",
-          "avg_move": 0.63,
-          "window": {
-            "first_move_at": "2026-12-14T14:57:54Z",
-            "last_move_at": "2026-12-14T15:22:58Z",
-            "minutes": 25.1
-          },
-          "slice_hours": 24
-        },
-        {
-          "market": "spreads",
-          "books_moved": 7,
-          "direction": "PIT",
-          "direction_label": "toward PIT",
-          "avg_move": 0.5,
-          "window": {
-            "first_move_at": "2026-12-14T04:51:41Z",
-            "last_move_at": "2026-12-14T05:11:19Z",
-            "minutes": 19.6
-          },
-          "slice_hours": 24
-        },
-        {
-          "market": "totals",
-          "books_moved": 5,
-          "direction": "under",
-          "direction_label": "toward the under",
-          "avg_move": 0.5,
-          "window": {
-            "first_move_at": "2026-12-15T00:44:58Z",
-            "last_move_at": "2026-12-15T01:05:12Z",
-            "minutes": 20.2
-          },
-          "slice_hours": 24
-        },
-        {
-          "market": "totals",
-          "books_moved": 3,
-          "direction": "under",
-          "direction_label": "toward the under",
-          "avg_move": 0.5,
-          "window": {
-            "first_move_at": "2026-12-14T18:05:44Z",
-            "last_move_at": "2026-12-14T18:10:57Z",
-            "minutes": 5.2
-          },
-          "slice_hours": 24
-        },
-        {
-          "market": "totals",
-          "books_moved": 3,
-          "direction": "over",
-          "direction_label": "toward the over",
-          "avg_move": 0.5,
-          "window": {
-            "first_move_at": "2026-12-14T16:34:03Z",
-            "last_move_at": "2026-12-14T16:44:36Z",
-            "minutes": 10.6
-          },
-          "slice_hours": 24
-        },
-        {
-          "market": "totals",
-          "books_moved": 4,
-          "direction": "under",
-          "direction_label": "toward the under",
-          "avg_move": 0.5,
-          "window": {
-            "first_move_at": "2026-12-14T16:28:30Z",
-            "last_move_at": "2026-12-14T16:34:14Z",
-            "minutes": 5.7
-          },
-          "slice_hours": 24
-        },
-        {
-          "market": "totals",
-          "books_moved": 3,
-          "direction": "over",
-          "direction_label": "toward the over",
-          "avg_move": 0.5,
-          "window": {
-            "first_move_at": "2026-12-14T15:02:39Z",
-            "last_move_at": "2026-12-14T15:17:35Z",
-            "minutes": 14.9
-          },
-          "slice_hours": 24
-        },
-        {
-          "market": "totals",
-          "books_moved": 3,
-          "direction": "over",
-          "direction_label": "toward the over",
-          "avg_move": 0.5,
-          "window": {
-            "first_move_at": "2026-12-14T12:03:50Z",
-            "last_move_at": "2026-12-14T12:14:34Z",
-            "minutes": 10.7
-          },
-          "slice_hours": 24
-        }
-      ],
-      "rating_age": {
-        "home_days": 6,
-        "away_days": 6,
-        "state": "observed"
-      },
-      "kalshi": {
-        "status": "ok",
-        "event_ticker": "KXNFLSPREAD-26DEC14PITJAC",
-        "link_method": "ticker_parse",
-        "observed_at": "2026-12-15T01:11:31Z",
-        "window": {
-          "from": "2026-12-15T00:40:00Z",
-          "to": "2026-12-15T01:10:00Z",
-          "minutes": 30.0
-        },
-        "volume": {
-          "notional_usd_total": 8990300.0,
-          "contracts_total": 8990300,
-          "trades_total": null,
-          "total_scope": "moneyline",
-          "notional_usd_window": 4089382.85,
-          "contracts_window": 4089383,
-          "trades_window": 17230,
+          "notional_usd_window": 10937.24,
+          "contracts_window": 10937,
+          "trades_window": 296,
           "markets_window": [
             "spreads",
             "totals",
@@ -1171,23 +212,1406 @@
         },
         "most_active_strike": {
           "market": "h2h",
-          "ticker": "KXNFLGAME-26DEC14PITJAC-PIT",
+          "ticker": "KXNFLGAME-26DEC17SFLAC-LAC",
           "strike_home_margin": null,
           "strike_total": null,
-          "strike_text": "Pittsburgh",
-          "notional_usd": 1572474.21,
-          "contracts": 1572474,
-          "trades": 7573
+          "strike_text": "Los Angeles C",
+          "notional_usd": 6263.21,
+          "contracts": 6263,
+          "trades": 72
         },
         "h2h_implied": {
           "state": "observed",
-          "home_percent": 70.0,
-          "away_percent": 31.0,
+          "home_percent": 15.0,
+          "away_percent": 85.0,
           "basis": "last_trade",
-          "priced_at": "2026-12-15T01:11:16Z",
-          "observed_at": "2026-12-15T01:11:31Z",
-          "home_ticker": "KXNFLGAME-26DEC14PITJAC-JAC",
-          "away_ticker": "KXNFLGAME-26DEC14PITJAC-PIT"
+          "priced_at": "2026-12-15T01:21:19Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC17SFLAC-LAC",
+          "away_ticker": "KXNFLGAME-26DEC17SFLAC-SF"
+        },
+        "strikes": [
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "Los Angeles C",
+            "ticker": "KXNFLGAME-26DEC17SFLAC-LAC",
+            "contracts": 6263,
+            "notional_usd": 6263.21,
+            "trades": 72,
+            "first_trade_at": "2026-12-15T00:50:05Z",
+            "last_trade_at": "2026-12-15T01:19:49Z"
+          },
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "San Francisco",
+            "ticker": "KXNFLGAME-26DEC17SFLAC-SF",
+            "contracts": 4643,
+            "notional_usd": 4643.09,
+            "trades": 218,
+            "first_trade_at": "2026-12-15T00:50:19Z",
+            "last_trade_at": "2026-12-15T01:19:42Z"
+          },
+          {
+            "market": "spreads",
+            "strike_home_margin": -14.0,
+            "strike_total": null,
+            "strike_text": "San Francisco wins by over 13.5 points",
+            "ticker": "KXNFLSPREAD-26DEC17SFLAC-SF14",
+            "contracts": 13,
+            "notional_usd": 12.82,
+            "trades": 2,
+            "first_trade_at": "2026-12-15T00:56:47Z",
+            "last_trade_at": "2026-12-15T01:02:52Z"
+          },
+          {
+            "market": "totals",
+            "strike_home_margin": null,
+            "strike_total": 47.5,
+            "strike_text": "Over 47.5 points",
+            "ticker": "KXNFLTOTAL-26DEC17SFLAC-48",
+            "contracts": 12,
+            "notional_usd": 12.12,
+            "trades": 1,
+            "first_trade_at": "2026-12-15T00:55:28Z",
+            "last_trade_at": "2026-12-15T00:55:28Z"
+          },
+          {
+            "market": "totals",
+            "strike_home_margin": null,
+            "strike_total": 55.5,
+            "strike_text": "Over 55.5 points",
+            "ticker": "KXNFLTOTAL-26DEC17SFLAC-56",
+            "contracts": 6,
+            "notional_usd": 6.0,
+            "trades": 3,
+            "first_trade_at": "2026-12-15T01:00:05Z",
+            "last_trade_at": "2026-12-15T01:00:05Z"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "2026-15-SEA-PHI",
+      "season": 2026,
+      "week": 15,
+      "away": "SEA",
+      "home": "PHI",
+      "away_team": "Seattle Seahawks",
+      "home_team": "Philadelphia Eagles",
+      "kickoff": "2026-12-19T22:00:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": -11.5,
+        "spread_home": 11.5,
+        "books": 13,
+        "opened_home_margin": -8.0,
+        "open_books": 13,
+        "move": -3.5,
+        "move_toward": "SEA",
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "PHI",
+          "direction_label": "toward PHI",
+          "avg_move": 0.67,
+          "window": {
+            "first_move_at": "2026-12-14T21:55:58Z",
+            "last_move_at": "2026-12-14T22:16:38Z",
+            "minutes": 20.7
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 9,
+          "direction": "SEA",
+          "direction_label": "toward SEA",
+          "avg_move": 0.68,
+          "window": {
+            "first_move_at": "2026-12-14T20:59:13Z",
+            "last_move_at": "2026-12-14T21:15:11Z",
+            "minutes": 16.0
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 10,
+          "direction": "SEA",
+          "direction_label": "toward SEA",
+          "avg_move": 0.64,
+          "window": {
+            "first_move_at": "2026-12-14T19:22:12Z",
+            "last_move_at": "2026-12-14T19:58:25Z",
+            "minutes": 36.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 4,
+          "direction": "SEA",
+          "direction_label": "toward SEA",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T18:19:54Z",
+            "last_move_at": "2026-12-14T18:21:31Z",
+            "minutes": 1.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "SEA",
+          "direction_label": "toward SEA",
+          "avg_move": 0.67,
+          "window": {
+            "first_move_at": "2026-12-14T16:07:21Z",
+            "last_move_at": "2026-12-14T16:08:57Z",
+            "minutes": 1.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "SEA",
+          "direction_label": "toward SEA",
+          "avg_move": 0.67,
+          "window": {
+            "first_move_at": "2026-12-14T08:36:12Z",
+            "last_move_at": "2026-12-14T08:40:49Z",
+            "minutes": 4.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 4,
+          "direction": "SEA",
+          "direction_label": "toward SEA",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T05:26:38Z",
+            "last_move_at": "2026-12-14T05:37:46Z",
+            "minutes": 11.1
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "SEA",
+          "direction_label": "toward SEA",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T04:31:02Z",
+            "last_move_at": "2026-12-14T04:31:31Z",
+            "minutes": 0.5
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 7,
+          "direction": "SEA",
+          "direction_label": "toward SEA",
+          "avg_move": 0.86,
+          "window": {
+            "first_move_at": "2026-12-14T01:43:02Z",
+            "last_move_at": "2026-12-14T01:49:22Z",
+            "minutes": 6.3
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.83,
+          "window": {
+            "first_move_at": "2026-12-14T14:46:20Z",
+            "last_move_at": "2026-12-14T14:52:54Z",
+            "minutes": 6.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T12:43:41Z",
+            "last_move_at": "2026-12-14T12:44:18Z",
+            "minutes": 0.6
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC19SEAPHI",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 153300.0,
+          "contracts_total": 153300,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 1443.97,
+          "contracts_window": 1444,
+          "trades_window": 18,
+          "markets_window": [
+            "h2h"
+          ]
+        },
+        "most_active_strike": {
+          "market": "h2h",
+          "ticker": "KXNFLGAME-26DEC19SEAPHI-PHI",
+          "strike_home_margin": null,
+          "strike_total": null,
+          "strike_text": "Philadelphia",
+          "notional_usd": 1386.18,
+          "contracts": 1386,
+          "trades": 14
+        },
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 16.0,
+          "away_percent": 86.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T01:20:53Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC19SEAPHI-PHI",
+          "away_ticker": "KXNFLGAME-26DEC19SEAPHI-SEA"
+        },
+        "strikes": [
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "Philadelphia",
+            "ticker": "KXNFLGAME-26DEC19SEAPHI-PHI",
+            "contracts": 1386,
+            "notional_usd": 1386.18,
+            "trades": 14,
+            "first_trade_at": "2026-12-15T00:50:27Z",
+            "last_trade_at": "2026-12-15T01:19:51Z"
+          },
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "Seattle",
+            "ticker": "KXNFLGAME-26DEC19SEAPHI-SEA",
+            "contracts": 58,
+            "notional_usd": 57.79,
+            "trades": 4,
+            "first_trade_at": "2026-12-15T00:50:00Z",
+            "last_trade_at": "2026-12-15T00:59:25Z"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "2026-15-CHI-BUF",
+      "season": 2026,
+      "week": 15,
+      "away": "CHI",
+      "home": "BUF",
+      "away_team": "Chicago Bears",
+      "home_team": "Buffalo Bills",
+      "kickoff": "2026-12-20T01:20:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": 2.5,
+        "spread_home": -2.5,
+        "books": 13,
+        "opened_home_margin": 2.5,
+        "open_books": 13,
+        "move": 0.0,
+        "move_toward": null,
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.67,
+          "window": {
+            "first_move_at": "2026-12-14T23:18:44Z",
+            "last_move_at": "2026-12-14T23:38:30Z",
+            "minutes": 19.8
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 12,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.85,
+          "window": {
+            "first_move_at": "2026-12-14T18:31:19Z",
+            "last_move_at": "2026-12-14T18:42:20Z",
+            "minutes": 11.0
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 7,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.57,
+          "window": {
+            "first_move_at": "2026-12-14T16:44:09Z",
+            "last_move_at": "2026-12-14T16:50:04Z",
+            "minutes": 5.9
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.67,
+          "window": {
+            "first_move_at": "2026-12-14T16:08:57Z",
+            "last_move_at": "2026-12-14T16:18:40Z",
+            "minutes": 9.7
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 13,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.98,
+          "window": {
+            "first_move_at": "2026-12-14T14:25:48Z",
+            "last_move_at": "2026-12-14T14:52:54Z",
+            "minutes": 27.1
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 4,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.88,
+          "window": {
+            "first_move_at": "2026-12-14T13:15:22Z",
+            "last_move_at": "2026-12-14T13:40:25Z",
+            "minutes": 25.1
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 5,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 1.1,
+          "window": {
+            "first_move_at": "2026-12-14T05:42:56Z",
+            "last_move_at": "2026-12-14T05:48:25Z",
+            "minutes": 5.5
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC19CHIBUF",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 222800.0,
+          "contracts_total": 222800,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 3479.03,
+          "contracts_window": 3479,
+          "trades_window": 98,
+          "markets_window": [
+            "h2h"
+          ]
+        },
+        "most_active_strike": {
+          "market": "h2h",
+          "ticker": "KXNFLGAME-26DEC19CHIBUF-CHI",
+          "strike_home_margin": null,
+          "strike_total": null,
+          "strike_text": "Chicago",
+          "notional_usd": 3179.18,
+          "contracts": 3179,
+          "trades": 78
+        },
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 58.0,
+          "away_percent": 43.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T01:21:20Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC19CHIBUF-BUF",
+          "away_ticker": "KXNFLGAME-26DEC19CHIBUF-CHI"
+        },
+        "strikes": [
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "Chicago",
+            "ticker": "KXNFLGAME-26DEC19CHIBUF-CHI",
+            "contracts": 3179,
+            "notional_usd": 3179.18,
+            "trades": 78,
+            "first_trade_at": "2026-12-15T00:51:05Z",
+            "last_trade_at": "2026-12-15T01:19:45Z"
+          },
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "Buffalo",
+            "ticker": "KXNFLGAME-26DEC19CHIBUF-BUF",
+            "contracts": 300,
+            "notional_usd": 299.85,
+            "trades": 20,
+            "first_trade_at": "2026-12-15T00:50:10Z",
+            "last_trade_at": "2026-12-15T01:05:14Z"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "2026-15-CIN-CAR",
+      "season": 2026,
+      "week": 15,
+      "away": "CIN",
+      "home": "CAR",
+      "away_team": "Cincinnati Bengals",
+      "home_team": "Carolina Panthers",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": -3.5,
+        "spread_home": 3.5,
+        "books": 13,
+        "opened_home_margin": -3.5,
+        "open_books": 13,
+        "move": 0.0,
+        "move_toward": null,
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 11,
+          "direction": "CIN",
+          "direction_label": "toward CIN",
+          "avg_move": 0.55,
+          "window": {
+            "first_move_at": "2026-12-14T03:09:29Z",
+            "last_move_at": "2026-12-14T03:15:20Z",
+            "minutes": 5.8
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 7,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.79,
+          "window": {
+            "first_move_at": "2026-12-14T23:28:05Z",
+            "last_move_at": "2026-12-14T23:33:48Z",
+            "minutes": 5.7
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 10,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 1.1,
+          "window": {
+            "first_move_at": "2026-12-14T23:28:03Z",
+            "last_move_at": "2026-12-14T23:28:49Z",
+            "minutes": 0.8
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 4,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.63,
+          "window": {
+            "first_move_at": "2026-12-14T20:08:25Z",
+            "last_move_at": "2026-12-14T20:23:30Z",
+            "minutes": 15.1
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 4,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.88,
+          "window": {
+            "first_move_at": "2026-12-14T18:05:25Z",
+            "last_move_at": "2026-12-14T18:11:16Z",
+            "minutes": 5.8
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 14,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.75,
+          "window": {
+            "first_move_at": "2026-12-14T15:54:03Z",
+            "last_move_at": "2026-12-14T17:22:22Z",
+            "minutes": 88.3
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 8,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.69,
+          "window": {
+            "first_move_at": "2026-12-14T14:35:43Z",
+            "last_move_at": "2026-12-14T14:41:21Z",
+            "minutes": 5.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 4,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.75,
+          "window": {
+            "first_move_at": "2026-12-14T13:15:20Z",
+            "last_move_at": "2026-12-14T13:20:14Z",
+            "minutes": 4.9
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 12,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 1.08,
+          "window": {
+            "first_move_at": "2026-12-14T05:41:22Z",
+            "last_move_at": "2026-12-14T05:48:05Z",
+            "minutes": 6.7
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 8,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.56,
+          "window": {
+            "first_move_at": "2026-12-14T02:19:05Z",
+            "last_move_at": "2026-12-14T02:50:24Z",
+            "minutes": 31.3
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC20CINCAR",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 77800.0,
+          "contracts_total": 77800,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 61.12,
+          "contracts_window": 61,
+          "trades_window": 6,
+          "markets_window": [
+            "h2h"
+          ]
+        },
+        "most_active_strike": {
+          "market": "h2h",
+          "ticker": "KXNFLGAME-26DEC20CINCAR-CAR",
+          "strike_home_margin": null,
+          "strike_total": null,
+          "strike_text": "Carolina",
+          "notional_usd": 61.12,
+          "contracts": 61,
+          "trades": 6
+        },
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 36.0,
+          "away_percent": 64.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T01:18:50Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC20CINCAR-CAR",
+          "away_ticker": "KXNFLGAME-26DEC20CINCAR-CIN"
+        },
+        "strikes": [
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "Carolina",
+            "ticker": "KXNFLGAME-26DEC20CINCAR-CAR",
+            "contracts": 61,
+            "notional_usd": 61.12,
+            "trades": 6,
+            "first_trade_at": "2026-12-15T00:53:32Z",
+            "last_trade_at": "2026-12-15T01:18:50Z"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "2026-15-MIA-GB",
+      "season": 2026,
+      "week": 15,
+      "away": "MIA",
+      "home": "GB",
+      "away_team": "Miami Dolphins",
+      "home_team": "Green Bay Packers",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": 13.5,
+        "spread_home": -13.5,
+        "books": 13,
+        "opened_home_margin": 14.0,
+        "open_books": 13,
+        "move": -0.5,
+        "move_toward": "MIA",
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 4,
+          "direction": "GB",
+          "direction_label": "toward GB",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T18:20:58Z",
+            "last_move_at": "2026-12-14T18:25:03Z",
+            "minutes": 4.1
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 7,
+          "direction": "MIA",
+          "direction_label": "toward MIA",
+          "avg_move": 0.57,
+          "window": {
+            "first_move_at": "2026-12-14T16:44:09Z",
+            "last_move_at": "2026-12-14T17:04:24Z",
+            "minutes": 20.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 6,
+          "direction": "MIA",
+          "direction_label": "toward MIA",
+          "avg_move": 0.83,
+          "window": {
+            "first_move_at": "2026-12-14T12:54:33Z",
+            "last_move_at": "2026-12-14T13:20:25Z",
+            "minutes": 25.9
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 6,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.58,
+          "window": {
+            "first_move_at": "2026-12-14T18:20:58Z",
+            "last_move_at": "2026-12-14T18:32:16Z",
+            "minutes": 11.3
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 6,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.58,
+          "window": {
+            "first_move_at": "2026-12-14T16:33:21Z",
+            "last_move_at": "2026-12-14T16:44:56Z",
+            "minutes": 11.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.83,
+          "window": {
+            "first_move_at": "2026-12-14T11:07:19Z",
+            "last_move_at": "2026-12-14T11:07:57Z",
+            "minutes": 0.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 4,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 1.25,
+          "window": {
+            "first_move_at": "2026-12-14T05:42:56Z",
+            "last_move_at": "2026-12-14T05:48:25Z",
+            "minutes": 5.5
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 1.0,
+          "window": {
+            "first_move_at": "2026-12-14T05:07:09Z",
+            "last_move_at": "2026-12-14T05:11:55Z",
+            "minutes": 4.8
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC20MIAGB",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 57500.0,
+          "contracts_total": 57500,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 1117.69,
+          "contracts_window": 1118,
+          "trades_window": 15,
+          "markets_window": [
+            "h2h"
+          ]
+        },
+        "most_active_strike": {
+          "market": "h2h",
+          "ticker": "KXNFLGAME-26DEC20MIAGB-GB",
+          "strike_home_margin": null,
+          "strike_total": null,
+          "strike_text": "Green Bay",
+          "notional_usd": 660.99,
+          "contracts": 661,
+          "trades": 9
+        },
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 88.0,
+          "away_percent": 13.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T01:21:02Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC20MIAGB-GB",
+          "away_ticker": "KXNFLGAME-26DEC20MIAGB-MIA"
+        },
+        "strikes": [
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "Green Bay",
+            "ticker": "KXNFLGAME-26DEC20MIAGB-GB",
+            "contracts": 661,
+            "notional_usd": 660.99,
+            "trades": 9,
+            "first_trade_at": "2026-12-15T00:51:30Z",
+            "last_trade_at": "2026-12-15T01:19:11Z"
+          },
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "Miami",
+            "ticker": "KXNFLGAME-26DEC20MIAGB-MIA",
+            "contracts": 457,
+            "notional_usd": 456.7,
+            "trades": 6,
+            "first_trade_at": "2026-12-15T01:01:29Z",
+            "last_trade_at": "2026-12-15T01:18:52Z"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "2026-15-JAX-HOU",
+      "season": 2026,
+      "week": 15,
+      "away": "JAX",
+      "home": "HOU",
+      "away_team": "Jacksonville Jaguars",
+      "home_team": "Houston Texans",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": -2.5,
+        "spread_home": 2.5,
+        "books": 12,
+        "opened_home_margin": -1.5,
+        "open_books": 12,
+        "move": -1.0,
+        "move_toward": "JAX",
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 10,
+          "direction": "HOU",
+          "direction_label": "toward HOU",
+          "avg_move": 0.55,
+          "window": {
+            "first_move_at": "2026-12-14T20:34:14Z",
+            "last_move_at": "2026-12-14T20:39:43Z",
+            "minutes": 5.5
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 9,
+          "direction": "JAX",
+          "direction_label": "toward JAX",
+          "avg_move": 0.6,
+          "window": {
+            "first_move_at": "2026-12-14T05:47:19Z",
+            "last_move_at": "2026-12-14T06:02:27Z",
+            "minutes": 15.1
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 5,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.6,
+          "window": {
+            "first_move_at": "2026-12-14T20:29:54Z",
+            "last_move_at": "2026-12-14T20:40:15Z",
+            "minutes": 10.3
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T16:33:21Z",
+            "last_move_at": "2026-12-14T16:33:45Z",
+            "minutes": 0.4
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.83,
+          "window": {
+            "first_move_at": "2026-12-14T05:47:37Z",
+            "last_move_at": "2026-12-14T05:48:25Z",
+            "minutes": 0.8
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC20JACHOU",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 38800.0,
+          "contracts_total": 38800,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 28.45,
+          "contracts_window": 28,
+          "trades_window": 3,
+          "markets_window": [
+            "h2h"
+          ]
+        },
+        "most_active_strike": {
+          "market": "h2h",
+          "ticker": "KXNFLGAME-26DEC20JACHOU-JAC",
+          "strike_home_margin": null,
+          "strike_total": null,
+          "strike_text": "Jacksonville",
+          "notional_usd": 28.45,
+          "contracts": 28,
+          "trades": 3
+        },
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 44.0,
+          "away_percent": 58.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T01:20:38Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC20JACHOU-HOU",
+          "away_ticker": "KXNFLGAME-26DEC20JACHOU-JAC"
+        },
+        "strikes": [
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "Jacksonville",
+            "ticker": "KXNFLGAME-26DEC20JACHOU-JAC",
+            "contracts": 28,
+            "notional_usd": 28.45,
+            "trades": 3,
+            "first_trade_at": "2026-12-15T01:02:57Z",
+            "last_trade_at": "2026-12-15T01:17:15Z"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "2026-15-CLE-NYG",
+      "season": 2026,
+      "week": 15,
+      "away": "CLE",
+      "home": "NYG",
+      "away_team": "Cleveland Browns",
+      "home_team": "New York Giants",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": 2.5,
+        "spread_home": -2.5,
+        "books": 13,
+        "opened_home_margin": 2.5,
+        "open_books": 13,
+        "move": 0.0,
+        "move_toward": null,
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "totals",
+          "books_moved": 4,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.75,
+          "window": {
+            "first_move_at": "2026-12-14T12:44:41Z",
+            "last_move_at": "2026-12-14T12:49:35Z",
+            "minutes": 4.9
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 4,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.88,
+          "window": {
+            "first_move_at": "2026-12-14T05:37:37Z",
+            "last_move_at": "2026-12-14T05:42:56Z",
+            "minutes": 5.3
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.67,
+          "window": {
+            "first_move_at": "2026-12-14T03:34:27Z",
+            "last_move_at": "2026-12-14T03:35:12Z",
+            "minutes": 0.8
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 6,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.92,
+          "window": {
+            "first_move_at": "2026-12-14T02:54:10Z",
+            "last_move_at": "2026-12-14T03:00:22Z",
+            "minutes": 6.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 9,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.78,
+          "window": {
+            "first_move_at": "2026-12-14T02:03:47Z",
+            "last_move_at": "2026-12-14T02:19:16Z",
+            "minutes": 15.5
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC20CLENYG",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 55600.0,
+          "contracts_total": 55600,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 982.15,
+          "contracts_window": 982,
+          "trades_window": 29,
+          "markets_window": [
+            "totals",
+            "h2h"
+          ]
+        },
+        "most_active_strike": {
+          "market": "h2h",
+          "ticker": "KXNFLGAME-26DEC20CLENYG-CLE",
+          "strike_home_margin": null,
+          "strike_total": null,
+          "strike_text": "Cleveland",
+          "notional_usd": 525.91,
+          "contracts": 526,
+          "trades": 21
+        },
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 57.0,
+          "away_percent": 43.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T01:19:39Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC20CLENYG-NYG",
+          "away_ticker": "KXNFLGAME-26DEC20CLENYG-CLE"
+        },
+        "strikes": [
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "Cleveland",
+            "ticker": "KXNFLGAME-26DEC20CLENYG-CLE",
+            "contracts": 526,
+            "notional_usd": 525.91,
+            "trades": 21,
+            "first_trade_at": "2026-12-15T00:50:55Z",
+            "last_trade_at": "2026-12-15T01:19:39Z"
+          },
+          {
+            "market": "totals",
+            "strike_home_margin": null,
+            "strike_total": 39.5,
+            "strike_text": "Over 39.5 points",
+            "ticker": "KXNFLTOTAL-26DEC20CLENYG-40",
+            "contracts": 301,
+            "notional_usd": 301.41,
+            "trades": 1,
+            "first_trade_at": "2026-12-15T00:51:16Z",
+            "last_trade_at": "2026-12-15T00:51:16Z"
+          },
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "New York G",
+            "ticker": "KXNFLGAME-26DEC20CLENYG-NYG",
+            "contracts": 155,
+            "notional_usd": 154.83,
+            "trades": 7,
+            "first_trade_at": "2026-12-15T01:04:25Z",
+            "last_trade_at": "2026-12-15T01:12:12Z"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "2026-15-BAL-PIT",
+      "season": 2026,
+      "week": 15,
+      "away": "BAL",
+      "home": "PIT",
+      "away_team": "Baltimore Ravens",
+      "home_team": "Pittsburgh Steelers",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": 2.5,
+        "spread_home": -2.5,
+        "books": 12,
+        "opened_home_margin": 3.0,
+        "open_books": 12,
+        "move": -0.5,
+        "move_toward": "BAL",
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 9,
+          "direction": "BAL",
+          "direction_label": "toward BAL",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T20:24:13Z",
+            "last_move_at": "2026-12-14T20:50:08Z",
+            "minutes": 25.9
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 7,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.79,
+          "window": {
+            "first_move_at": "2026-12-14T15:58:29Z",
+            "last_move_at": "2026-12-14T16:18:40Z",
+            "minutes": 20.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.67,
+          "window": {
+            "first_move_at": "2026-12-14T02:08:40Z",
+            "last_move_at": "2026-12-14T02:24:08Z",
+            "minutes": 15.5
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC20BALPIT",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 34800.0,
+          "contracts_total": 34800,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 73.96,
+          "contracts_window": 74,
+          "trades_window": 2,
+          "markets_window": [
+            "h2h"
+          ]
+        },
+        "most_active_strike": {
+          "market": "h2h",
+          "ticker": "KXNFLGAME-26DEC20BALPIT-PIT",
+          "strike_home_margin": null,
+          "strike_total": null,
+          "strike_text": "Pittsburgh",
+          "notional_usd": 73.96,
+          "contracts": 74,
+          "trades": 2
+        },
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 59.0,
+          "away_percent": 42.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T00:55:53Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC20BALPIT-PIT",
+          "away_ticker": "KXNFLGAME-26DEC20BALPIT-BAL"
         },
         "strikes": [
           {
@@ -1195,552 +1619,1306 @@
             "strike_home_margin": null,
             "strike_total": null,
             "strike_text": "Pittsburgh",
-            "ticker": "KXNFLGAME-26DEC14PITJAC-PIT",
-            "contracts": 1572474,
-            "notional_usd": 1572474.21,
-            "trades": 7573,
-            "first_trade_at": "2026-12-15T00:40:00Z",
-            "last_trade_at": "2026-12-15T01:09:59Z"
+            "ticker": "KXNFLGAME-26DEC20BALPIT-PIT",
+            "contracts": 74,
+            "notional_usd": 73.96,
+            "trades": 2,
+            "first_trade_at": "2026-12-15T00:52:45Z",
+            "last_trade_at": "2026-12-15T00:55:53Z"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "2026-15-NO-TB",
+      "season": 2026,
+      "week": 15,
+      "away": "NO",
+      "home": "TB",
+      "away_team": "New Orleans Saints",
+      "home_team": "Tampa Bay Buccaneers",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": 6.5,
+        "spread_home": -6.5,
+        "books": 12,
+        "opened_home_margin": 6.0,
+        "open_books": 12,
+        "move": 0.5,
+        "move_toward": "TB",
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "totals",
+          "books_moved": 12,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.79,
+          "window": {
+            "first_move_at": "2026-12-15T00:44:32Z",
+            "last_move_at": "2026-12-15T01:05:42Z",
+            "minutes": 21.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 13,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 1.03,
+          "window": {
+            "first_move_at": "2026-12-14T22:01:29Z",
+            "last_move_at": "2026-12-14T22:22:16Z",
+            "minutes": 20.8
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 4,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.63,
+          "window": {
+            "first_move_at": "2026-12-14T16:24:19Z",
+            "last_move_at": "2026-12-14T16:33:56Z",
+            "minutes": 9.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 8,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.78,
+          "window": {
+            "first_move_at": "2026-12-14T13:10:48Z",
+            "last_move_at": "2026-12-14T13:44:08Z",
+            "minutes": 33.3
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 8,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.75,
+          "window": {
+            "first_move_at": "2026-12-14T05:47:37Z",
+            "last_move_at": "2026-12-14T06:07:48Z",
+            "minutes": 20.2
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC20NOTB",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 4400.0,
+          "contracts_total": 4400,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 0,
+          "contracts_window": 0,
+          "trades_window": 0,
+          "markets_window": []
+        },
+        "most_active_strike": null,
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 72.0,
+          "away_percent": 27.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-14T22:27:32Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC20NOTB-TB",
+          "away_ticker": "KXNFLGAME-26DEC20NOTB-NO"
+        },
+        "strikes": []
+      }
+    },
+    {
+      "game_id": "2026-15-IND-TEN",
+      "season": 2026,
+      "week": 15,
+      "away": "IND",
+      "home": "TEN",
+      "away_team": "Indianapolis Colts",
+      "home_team": "Tennessee Titans",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": 1.5,
+        "spread_home": -1.5,
+        "books": 12,
+        "opened_home_margin": 1.5,
+        "open_books": 12,
+        "move": 0.0,
+        "move_toward": null,
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "IND",
+          "direction_label": "toward IND",
+          "avg_move": 1.0,
+          "window": {
+            "first_move_at": "2026-12-14T22:21:57Z",
+            "last_move_at": "2026-12-14T22:22:17Z",
+            "minutes": 0.3
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 5,
+          "direction": "IND",
+          "direction_label": "toward IND",
+          "avg_move": 1.2,
+          "window": {
+            "first_move_at": "2026-12-14T03:04:47Z",
+            "last_move_at": "2026-12-14T03:15:20Z",
+            "minutes": 10.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "IND",
+          "direction_label": "toward IND",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T02:24:05Z",
+            "last_move_at": "2026-12-14T02:27:58Z",
+            "minutes": 3.9
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 7,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.64,
+          "window": {
+            "first_move_at": "2026-12-14T16:23:48Z",
+            "last_move_at": "2026-12-14T16:50:03Z",
+            "minutes": 26.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 11,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.91,
+          "window": {
+            "first_move_at": "2026-12-14T05:32:49Z",
+            "last_move_at": "2026-12-14T05:38:00Z",
+            "minutes": 5.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 5,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.9,
+          "window": {
+            "first_move_at": "2026-12-14T04:46:08Z",
+            "last_move_at": "2026-12-14T05:07:30Z",
+            "minutes": 21.4
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.67,
+          "window": {
+            "first_move_at": "2026-12-14T03:46:08Z",
+            "last_move_at": "2026-12-14T04:01:22Z",
+            "minutes": 15.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 5,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T02:27:58Z",
+            "last_move_at": "2026-12-14T02:49:06Z",
+            "minutes": 21.1
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC20INDTEN",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 13200.0,
+          "contracts_total": 13200,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 0,
+          "contracts_window": 0,
+          "trades_window": 0,
+          "markets_window": []
+        },
+        "most_active_strike": null,
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 51.0,
+          "away_percent": 49.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T00:28:21Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC20INDTEN-TEN",
+          "away_ticker": "KXNFLGAME-26DEC20INDTEN-IND"
+        },
+        "strikes": []
+      }
+    },
+    {
+      "game_id": "2026-15-ATL-WAS",
+      "season": 2026,
+      "week": 15,
+      "away": "ATL",
+      "home": "WAS",
+      "away_team": "Atlanta Falcons",
+      "home_team": "Washington Commanders",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": 5.5,
+        "spread_home": -5.5,
+        "books": 13,
+        "opened_home_margin": 5.5,
+        "open_books": 13,
+        "move": 0.0,
+        "move_toward": null,
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 11,
+          "direction": "ATL",
+          "direction_label": "toward ATL",
+          "avg_move": 0.55,
+          "window": {
+            "first_move_at": "2026-12-14T16:49:14Z",
+            "last_move_at": "2026-12-14T16:55:08Z",
+            "minutes": 5.9
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 14,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.93,
+          "window": {
+            "first_move_at": "2026-12-14T20:40:14Z",
+            "last_move_at": "2026-12-14T20:50:20Z",
+            "minutes": 10.1
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC20ATLWAS",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 20500.0,
+          "contracts_total": 20500,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 0,
+          "contracts_window": 0,
+          "trades_window": 0,
+          "markets_window": []
+        },
+        "most_active_strike": null,
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 71.0,
+          "away_percent": 29.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-14T23:56:05Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC20ATLWAS-WAS",
+          "away_ticker": "KXNFLGAME-26DEC20ATLWAS-ATL"
+        },
+        "strikes": []
+      }
+    },
+    {
+      "game_id": "2026-15-NYJ-ARI",
+      "season": 2026,
+      "week": 15,
+      "away": "NYJ",
+      "home": "ARI",
+      "away_team": "New York Jets",
+      "home_team": "Arizona Cardinals",
+      "kickoff": "2026-12-20T21:05:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": -3.5,
+        "spread_home": 3.5,
+        "books": 13,
+        "opened_home_margin": -3.0,
+        "open_books": 13,
+        "move": -0.5,
+        "move_toward": "NYJ",
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 5,
+          "direction": "NYJ",
+          "direction_label": "toward NYJ",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T13:33:54Z",
+            "last_move_at": "2026-12-14T13:56:32Z",
+            "minutes": 22.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "NYJ",
+          "direction_label": "toward NYJ",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T03:50:33Z",
+            "last_move_at": "2026-12-14T03:51:24Z",
+            "minutes": 0.8
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 9,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.67,
+          "window": {
+            "first_move_at": "2026-12-14T22:14:08Z",
+            "last_move_at": "2026-12-14T22:32:21Z",
+            "minutes": 18.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 12,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.96,
+          "window": {
+            "first_move_at": "2026-12-14T06:06:42Z",
+            "last_move_at": "2026-12-14T06:17:51Z",
+            "minutes": 11.2
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC20NYJARI",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 16700.0,
+          "contracts_total": 16700,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 15.12,
+          "contracts_window": 15,
+          "trades_window": 2,
+          "markets_window": [
+            "h2h"
+          ]
+        },
+        "most_active_strike": {
+          "market": "h2h",
+          "ticker": "KXNFLGAME-26DEC20NYJARI-ARI",
+          "strike_home_margin": null,
+          "strike_total": null,
+          "strike_text": "Arizona",
+          "notional_usd": 15.12,
+          "contracts": 15,
+          "trades": 2
+        },
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 38.0,
+          "away_percent": 64.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T01:19:45Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC20NYJARI-ARI",
+          "away_ticker": "KXNFLGAME-26DEC20NYJARI-NYJ"
+        },
+        "strikes": [
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "Arizona",
+            "ticker": "KXNFLGAME-26DEC20NYJARI-ARI",
+            "contracts": 15,
+            "notional_usd": 15.12,
+            "trades": 2,
+            "first_trade_at": "2026-12-15T01:18:28Z",
+            "last_trade_at": "2026-12-15T01:19:45Z"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "2026-15-DEN-LV",
+      "season": 2026,
+      "week": 15,
+      "away": "DEN",
+      "home": "LV",
+      "away_team": "Denver Broncos",
+      "home_team": "Las Vegas Raiders",
+      "kickoff": "2026-12-20T21:25:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": -6.5,
+        "spread_home": 6.5,
+        "books": 13,
+        "opened_home_margin": -4.5,
+        "open_books": 13,
+        "move": -2.0,
+        "move_toward": "DEN",
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "DEN",
+          "direction_label": "toward DEN",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T23:28:22Z",
+            "last_move_at": "2026-12-14T23:38:37Z",
+            "minutes": 10.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 12,
+          "direction": "DEN",
+          "direction_label": "toward DEN",
+          "avg_move": 0.54,
+          "window": {
+            "first_move_at": "2026-12-14T22:45:12Z",
+            "last_move_at": "2026-12-14T22:57:25Z",
+            "minutes": 12.2
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 7,
+          "direction": "DEN",
+          "direction_label": "toward DEN",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T16:49:14Z",
+            "last_move_at": "2026-12-14T16:59:58Z",
+            "minutes": 10.7
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 6,
+          "direction": "LV",
+          "direction_label": "toward LV",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T12:49:20Z",
+            "last_move_at": "2026-12-14T13:15:00Z",
+            "minutes": 25.7
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "DEN",
+          "direction_label": "toward DEN",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T11:53:00Z",
+            "last_move_at": "2026-12-14T12:04:35Z",
+            "minutes": 11.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 6,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.58,
+          "window": {
+            "first_move_at": "2026-12-14T18:55:33Z",
+            "last_move_at": "2026-12-14T18:57:07Z",
+            "minutes": 1.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 5,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T16:33:21Z",
+            "last_move_at": "2026-12-14T17:05:00Z",
+            "minutes": 31.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 9,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.56,
+          "window": {
+            "first_move_at": "2026-12-14T06:11:51Z",
+            "last_move_at": "2026-12-14T06:28:23Z",
+            "minutes": 16.5
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC20DENLV",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 34300.0,
+          "contracts_total": 34300,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 0,
+          "contracts_window": 0,
+          "trades_window": 0,
+          "markets_window": []
+        },
+        "most_active_strike": null,
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 28.0,
+          "away_percent": 72.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T00:03:17Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC20DENLV-LV",
+          "away_ticker": "KXNFLGAME-26DEC20DENLV-DEN"
+        },
+        "strikes": []
+      }
+    },
+    {
+      "game_id": "2026-15-DAL-LA",
+      "season": 2026,
+      "week": 15,
+      "away": "DAL",
+      "home": "LA",
+      "away_team": "Dallas Cowboys",
+      "home_team": "Los Angeles Rams",
+      "kickoff": "2026-12-20T21:25:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": 3.5,
+        "spread_home": -3.5,
+        "books": 13,
+        "opened_home_margin": 6.0,
+        "open_books": 13,
+        "move": -2.5,
+        "move_toward": "DAL",
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 12,
+          "direction": "DAL",
+          "direction_label": "toward DAL",
+          "avg_move": 0.54,
+          "window": {
+            "first_move_at": "2026-12-14T18:20:37Z",
+            "last_move_at": "2026-12-14T18:37:12Z",
+            "minutes": 16.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 4,
+          "direction": "DAL",
+          "direction_label": "toward DAL",
+          "avg_move": 0.88,
+          "window": {
+            "first_move_at": "2026-12-14T16:49:50Z",
+            "last_move_at": "2026-12-14T17:14:24Z",
+            "minutes": 24.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 6,
+          "direction": "DAL",
+          "direction_label": "toward DAL",
+          "avg_move": 0.75,
+          "window": {
+            "first_move_at": "2026-12-14T13:20:14Z",
+            "last_move_at": "2026-12-14T13:39:50Z",
+            "minutes": 19.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 8,
+          "direction": "DAL",
+          "direction_label": "toward DAL",
+          "avg_move": 0.81,
+          "window": {
+            "first_move_at": "2026-12-14T06:12:44Z",
+            "last_move_at": "2026-12-14T06:13:25Z",
+            "minutes": 0.7
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 8,
+          "direction": "DAL",
+          "direction_label": "toward DAL",
+          "avg_move": 0.81,
+          "window": {
+            "first_move_at": "2026-12-14T03:13:42Z",
+            "last_move_at": "2026-12-14T03:15:20Z",
+            "minutes": 1.6
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "LA",
+          "direction_label": "toward LA",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T02:59:40Z",
+            "last_move_at": "2026-12-14T03:00:21Z",
+            "minutes": 0.7
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "DAL",
+          "direction_label": "toward DAL",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T02:40:07Z",
+            "last_move_at": "2026-12-14T02:45:23Z",
+            "minutes": 5.3
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "LA",
+          "direction_label": "toward LA",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T02:24:05Z",
+            "last_move_at": "2026-12-14T02:24:07Z",
+            "minutes": 0.0
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "DAL",
+          "direction_label": "toward DAL",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T01:53:53Z",
+            "last_move_at": "2026-12-14T01:54:14Z",
+            "minutes": 0.3
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "LA",
+          "direction_label": "toward LA",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T01:33:06Z",
+            "last_move_at": "2026-12-14T01:44:00Z",
+            "minutes": 10.9
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T06:33:09Z",
+            "last_move_at": "2026-12-14T06:33:25Z",
+            "minutes": 0.3
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC20DALLAR",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 53500.0,
+          "contracts_total": 53500,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 1244.22,
+          "contracts_window": 1244,
+          "trades_window": 10,
+          "markets_window": [
+            "totals",
+            "h2h"
+          ]
+        },
+        "most_active_strike": {
+          "market": "h2h",
+          "ticker": "KXNFLGAME-26DEC20DALLAR-DAL",
+          "strike_home_margin": null,
+          "strike_total": null,
+          "strike_text": "Dallas",
+          "notional_usd": 859.63,
+          "contracts": 860,
+          "trades": 6
+        },
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 65.0,
+          "away_percent": 35.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T01:07:54Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC20DALLAR-LAR",
+          "away_ticker": "KXNFLGAME-26DEC20DALLAR-DAL"
+        },
+        "strikes": [
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
+            "strike_total": null,
+            "strike_text": "Dallas",
+            "ticker": "KXNFLGAME-26DEC20DALLAR-DAL",
+            "contracts": 860,
+            "notional_usd": 859.63,
+            "trades": 6,
+            "first_trade_at": "2026-12-15T01:00:16Z",
+            "last_trade_at": "2026-12-15T01:07:54Z"
           },
           {
-            "market": "spreads",
-            "strike_home_margin": 6.0,
+            "market": "totals",
+            "strike_home_margin": null,
+            "strike_total": 51.5,
+            "strike_text": "Over 51.5 points",
+            "ticker": "KXNFLTOTAL-26DEC20DALLAR-52",
+            "contracts": 385,
+            "notional_usd": 384.59,
+            "trades": 4,
+            "first_trade_at": "2026-12-15T00:55:19Z",
+            "last_trade_at": "2026-12-15T00:55:19Z"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "2026-15-DET-MIN",
+      "season": 2026,
+      "week": 15,
+      "away": "DET",
+      "home": "MIN",
+      "away_team": "Detroit Lions",
+      "home_team": "Minnesota Vikings",
+      "kickoff": "2026-12-21T01:20:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": 3.5,
+        "spread_home": -3.5,
+        "books": 12,
+        "opened_home_margin": 2.5,
+        "open_books": 12,
+        "move": 1.0,
+        "move_toward": "MIN",
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 11,
+          "direction": "MIN",
+          "direction_label": "toward MIN",
+          "avg_move": 0.55,
+          "window": {
+            "first_move_at": "2026-12-14T03:00:24Z",
+            "last_move_at": "2026-12-14T03:30:16Z",
+            "minutes": 29.9
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.67,
+          "window": {
+            "first_move_at": "2026-12-14T18:42:03Z",
+            "last_move_at": "2026-12-14T18:57:33Z",
+            "minutes": 15.5
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 11,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.63,
+          "window": {
+            "first_move_at": "2026-12-14T16:33:36Z",
+            "last_move_at": "2026-12-14T16:59:59Z",
+            "minutes": 26.4
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLSPREAD-26DEC20DETMIN",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 124600.0,
+          "contracts_total": 124600,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 543.94,
+          "contracts_window": 544,
+          "trades_window": 25,
+          "markets_window": [
+            "h2h"
+          ]
+        },
+        "most_active_strike": {
+          "market": "h2h",
+          "ticker": "KXNFLGAME-26DEC20DETMIN-DET",
+          "strike_home_margin": null,
+          "strike_total": null,
+          "strike_text": "Detroit",
+          "notional_usd": 341.85,
+          "contracts": 342,
+          "trades": 15
+        },
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 63.0,
+          "away_percent": 37.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T01:19:08Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC20DETMIN-MIN",
+          "away_ticker": "KXNFLGAME-26DEC20DETMIN-DET"
+        },
+        "strikes": [
+          {
+            "market": "h2h",
+            "strike_home_margin": null,
             "strike_total": null,
-            "strike_text": "Jacksonville wins by over 5.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC6",
-            "contracts": 1027906,
-            "notional_usd": 1027906.43,
-            "trades": 2312,
-            "first_trade_at": "2026-12-15T00:40:01Z",
-            "last_trade_at": "2026-12-15T01:09:57Z"
+            "strike_text": "Detroit",
+            "ticker": "KXNFLGAME-26DEC20DETMIN-DET",
+            "contracts": 342,
+            "notional_usd": 341.85,
+            "trades": 15,
+            "first_trade_at": "2026-12-15T01:00:35Z",
+            "last_trade_at": "2026-12-15T01:19:08Z"
           },
           {
             "market": "h2h",
             "strike_home_margin": null,
             "strike_total": null,
-            "strike_text": "Jacksonville",
-            "ticker": "KXNFLGAME-26DEC14PITJAC-JAC",
-            "contracts": 293631,
-            "notional_usd": 293631.17,
-            "trades": 3015,
-            "first_trade_at": "2026-12-15T00:40:00Z",
-            "last_trade_at": "2026-12-15T01:09:59Z"
+            "strike_text": "Minnesota",
+            "ticker": "KXNFLGAME-26DEC20DETMIN-MIN",
+            "contracts": 202,
+            "notional_usd": 202.09,
+            "trades": 10,
+            "first_trade_at": "2026-12-15T00:56:22Z",
+            "last_trade_at": "2026-12-15T01:18:13Z"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "2026-15-NE-KC",
+      "season": 2026,
+      "week": 15,
+      "away": "NE",
+      "home": "KC",
+      "away_team": "New England Patriots",
+      "home_team": "Kansas City Chiefs",
+      "kickoff": "2026-12-22T01:15:00Z",
+      "neutral_site": false,
+      "venue": null,
+      "consensus": {
+        "home_margin": 10.5,
+        "spread_home": -10.5,
+        "books": 11,
+        "opened_home_margin": 9.5,
+        "open_books": 11,
+        "move": 1.0,
+        "move_toward": "KC",
+        "observed_at": "2026-12-15T01:21:15Z"
+      },
+      "bd_number": null,
+      "bd_number_absent": {
+        "reason": "no_run"
+      },
+      "edge": null,
+      "steam": [
+        {
+          "market": "spreads",
+          "books_moved": 6,
+          "direction": "NE",
+          "direction_label": "toward NE",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-15T00:54:26Z",
+            "last_move_at": "2026-12-15T00:55:01Z",
+            "minutes": 0.6
           },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 5,
+          "direction": "KC",
+          "direction_label": "toward KC",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T22:16:38Z",
+            "last_move_at": "2026-12-14T22:32:21Z",
+            "minutes": 15.7
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "KC",
+          "direction_label": "toward KC",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T19:53:40Z",
+            "last_move_at": "2026-12-14T19:58:46Z",
+            "minutes": 5.1
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "KC",
+          "direction_label": "toward KC",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T06:18:28Z",
+            "last_move_at": "2026-12-14T06:22:57Z",
+            "minutes": 4.5
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "KC",
+          "direction_label": "toward KC",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T04:00:36Z",
+            "last_move_at": "2026-12-14T04:01:31Z",
+            "minutes": 0.9
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "spreads",
+          "books_moved": 3,
+          "direction": "NE",
+          "direction_label": "toward NE",
+          "avg_move": 0.5,
+          "window": {
+            "first_move_at": "2026-12-14T01:58:24Z",
+            "last_move_at": "2026-12-14T01:59:16Z",
+            "minutes": 0.9
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 3,
+          "direction": "under",
+          "direction_label": "toward the under",
+          "avg_move": 0.83,
+          "window": {
+            "first_move_at": "2026-12-14T20:40:00Z",
+            "last_move_at": "2026-12-14T20:45:06Z",
+            "minutes": 5.1
+          },
+          "slice_hours": 24
+        },
+        {
+          "market": "totals",
+          "books_moved": 4,
+          "direction": "over",
+          "direction_label": "toward the over",
+          "avg_move": 0.75,
+          "window": {
+            "first_move_at": "2026-12-14T14:10:59Z",
+            "last_move_at": "2026-12-14T14:11:38Z",
+            "minutes": 0.7
+          },
+          "slice_hours": 24
+        }
+      ],
+      "rating_age": {
+        "home_days": null,
+        "away_days": null,
+        "state": "asserted"
+      },
+      "kalshi": {
+        "status": "ok",
+        "event_ticker": "KXNFLGAME-26DEC21NEKC",
+        "link_method": "ticker_parse",
+        "observed_at": "2026-12-15T01:21:33Z",
+        "window": {
+          "from": "2026-12-15T00:50:00Z",
+          "to": "2026-12-15T01:20:00Z",
+          "minutes": 30.0
+        },
+        "volume": {
+          "notional_usd_total": 97000.0,
+          "contracts_total": 97000,
+          "trades_total": null,
+          "total_scope": "moneyline",
+          "notional_usd_window": 625.49,
+          "contracts_window": 625,
+          "trades_window": 12,
+          "markets_window": [
+            "h2h"
+          ]
+        },
+        "most_active_strike": {
+          "market": "h2h",
+          "ticker": "KXNFLGAME-26DEC21NEKC-NE",
+          "strike_home_margin": null,
+          "strike_total": null,
+          "strike_text": "New England",
+          "notional_usd": 625.49,
+          "contracts": 625,
+          "trades": 12
+        },
+        "h2h_implied": {
+          "state": "observed",
+          "home_percent": 81.0,
+          "away_percent": 18.0,
+          "basis": "last_trade",
+          "priced_at": "2026-12-15T01:20:16Z",
+          "observed_at": "2026-12-15T01:21:33Z",
+          "home_ticker": "KXNFLGAME-26DEC21NEKC-KC",
+          "away_ticker": "KXNFLGAME-26DEC21NEKC-NE"
+        },
+        "strikes": [
           {
-            "market": "totals",
+            "market": "h2h",
             "strike_home_margin": null,
-            "strike_total": 37.5,
-            "strike_text": "Over 37.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-38",
-            "contracts": 284126,
-            "notional_usd": 284125.79,
-            "trades": 1507,
-            "first_trade_at": "2026-12-15T00:40:01Z",
-            "last_trade_at": "2026-12-15T01:09:59Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 15.0,
             "strike_total": null,
-            "strike_text": "Jacksonville wins by over 14.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC15",
-            "contracts": 206335,
-            "notional_usd": 206335.28,
-            "trades": 48,
-            "first_trade_at": "2026-12-15T00:40:45Z",
-            "last_trade_at": "2026-12-15T01:05:13Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 7.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 6.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC7",
-            "contracts": 196545,
-            "notional_usd": 196545.2,
-            "trades": 601,
-            "first_trade_at": "2026-12-15T00:40:01Z",
-            "last_trade_at": "2026-12-15T01:09:58Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 8.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 7.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC8",
-            "contracts": 85956,
-            "notional_usd": 85955.75,
-            "trades": 288,
-            "first_trade_at": "2026-12-15T00:40:07Z",
-            "last_trade_at": "2026-12-15T01:09:59Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 4.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 3.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC4",
-            "contracts": 62825,
-            "notional_usd": 62824.53,
-            "trades": 184,
-            "first_trade_at": "2026-12-15T00:40:02Z",
-            "last_trade_at": "2026-12-15T01:09:58Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 55.5,
-            "strike_text": "Over 55.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-56",
-            "contracts": 57259,
-            "notional_usd": 57259.08,
-            "trades": 36,
-            "first_trade_at": "2026-12-15T00:40:46Z",
-            "last_trade_at": "2026-12-15T01:08:16Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 39.5,
-            "strike_text": "Over 39.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-40",
-            "contracts": 41124,
-            "notional_usd": 41124.48,
-            "trades": 151,
-            "first_trade_at": "2026-12-15T00:40:03Z",
-            "last_trade_at": "2026-12-15T01:09:57Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 10.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 9.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC10",
-            "contracts": 34731,
-            "notional_usd": 34730.55,
-            "trades": 96,
-            "first_trade_at": "2026-12-15T00:40:17Z",
-            "last_trade_at": "2026-12-15T01:09:46Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 11.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 10.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC11",
-            "contracts": 34359,
-            "notional_usd": 34359.18,
-            "trades": 50,
-            "first_trade_at": "2026-12-15T00:40:27Z",
-            "last_trade_at": "2026-12-15T01:09:53Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 3.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 2.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC3",
-            "contracts": 24304,
-            "notional_usd": 24303.6,
-            "trades": 161,
-            "first_trade_at": "2026-12-15T00:40:26Z",
-            "last_trade_at": "2026-12-15T01:09:59Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 38.5,
-            "strike_text": "Over 38.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-39",
-            "contracts": 22403,
-            "notional_usd": 22403.01,
-            "trades": 136,
-            "first_trade_at": "2026-12-15T00:40:01Z",
-            "last_trade_at": "2026-12-15T01:09:41Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 5.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 4.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC5",
-            "contracts": 18743,
-            "notional_usd": 18743.43,
-            "trades": 127,
-            "first_trade_at": "2026-12-15T00:40:31Z",
-            "last_trade_at": "2026-12-15T01:09:41Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 34.5,
-            "strike_text": "Over 34.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-35",
-            "contracts": 14336,
-            "notional_usd": 14336.1,
-            "trades": 118,
-            "first_trade_at": "2026-12-15T00:40:07Z",
-            "last_trade_at": "2026-12-15T01:09:54Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 40.5,
-            "strike_text": "Over 40.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-41",
-            "contracts": 12865,
-            "notional_usd": 12865.41,
-            "trades": 97,
-            "first_trade_at": "2026-12-15T00:40:49Z",
-            "last_trade_at": "2026-12-15T01:08:33Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": -3.0,
-            "strike_total": null,
-            "strike_text": "Pittsburgh wins by over 2.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-PIT3",
-            "contracts": 10541,
-            "notional_usd": 10540.58,
-            "trades": 71,
-            "first_trade_at": "2026-12-15T00:40:01Z",
-            "last_trade_at": "2026-12-15T01:09:41Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 19.5,
-            "strike_text": "Over 19.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-20",
-            "contracts": 10070,
-            "notional_usd": 10069.62,
-            "trades": 45,
-            "first_trade_at": "2026-12-15T00:44:03Z",
-            "last_trade_at": "2026-12-15T01:09:17Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 43.5,
-            "strike_text": "Over 43.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-44",
-            "contracts": 9559,
-            "notional_usd": 9558.73,
-            "trades": 49,
-            "first_trade_at": "2026-12-15T00:40:36Z",
-            "last_trade_at": "2026-12-15T01:09:44Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 31.5,
-            "strike_text": "Over 31.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-32",
-            "contracts": 7601,
-            "notional_usd": 7601.19,
-            "trades": 65,
-            "first_trade_at": "2026-12-15T00:41:56Z",
-            "last_trade_at": "2026-12-15T01:09:37Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": -7.0,
-            "strike_total": null,
-            "strike_text": "Pittsburgh wins by over 6.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-PIT7",
-            "contracts": 7445,
-            "notional_usd": 7444.82,
-            "trades": 42,
-            "first_trade_at": "2026-12-15T00:40:36Z",
-            "last_trade_at": "2026-12-15T01:08:32Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 21.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 20.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC21",
-            "contracts": 6445,
-            "notional_usd": 6445.35,
-            "trades": 19,
-            "first_trade_at": "2026-12-15T00:40:16Z",
-            "last_trade_at": "2026-12-15T01:09:49Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 42.5,
-            "strike_text": "Over 42.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-43",
-            "contracts": 5143,
-            "notional_usd": 5142.91,
-            "trades": 38,
-            "first_trade_at": "2026-12-15T00:40:21Z",
-            "last_trade_at": "2026-12-15T01:09:55Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 41.5,
-            "strike_text": "Over 41.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-42",
-            "contracts": 4346,
-            "notional_usd": 4345.88,
-            "trades": 38,
-            "first_trade_at": "2026-12-15T00:40:42Z",
-            "last_trade_at": "2026-12-15T01:08:33Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": -2.0,
-            "strike_total": null,
-            "strike_text": "Pittsburgh wins by over 1.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-PIT2",
-            "contracts": 3747,
-            "notional_usd": 3747.21,
-            "trades": 36,
-            "first_trade_at": "2026-12-15T00:40:04Z",
-            "last_trade_at": "2026-12-15T01:09:27Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": -10.0,
-            "strike_total": null,
-            "strike_text": "Pittsburgh wins by over 9.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-PIT10",
-            "contracts": 3075,
-            "notional_usd": 3074.78,
-            "trades": 21,
-            "first_trade_at": "2026-12-15T00:48:02Z",
-            "last_trade_at": "2026-12-15T01:03:10Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 14.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 13.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC14",
-            "contracts": 2833,
-            "notional_usd": 2832.73,
-            "trades": 34,
-            "first_trade_at": "2026-12-15T00:40:59Z",
-            "last_trade_at": "2026-12-15T01:05:56Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 52.5,
-            "strike_text": "Over 52.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-53",
-            "contracts": 2689,
-            "notional_usd": 2688.62,
-            "trades": 15,
-            "first_trade_at": "2026-12-15T00:41:53Z",
-            "last_trade_at": "2026-12-15T01:05:56Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 25.5,
-            "strike_text": "Over 25.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-26",
-            "contracts": 2506,
-            "notional_usd": 2506.31,
-            "trades": 27,
-            "first_trade_at": "2026-12-15T00:40:36Z",
-            "last_trade_at": "2026-12-15T01:09:44Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": -8.0,
-            "strike_total": null,
-            "strike_text": "Pittsburgh wins by over 7.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-PIT8",
-            "contracts": 2455,
-            "notional_usd": 2455.04,
-            "trades": 16,
-            "first_trade_at": "2026-12-15T00:40:01Z",
-            "last_trade_at": "2026-12-15T01:09:18Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 46.5,
-            "strike_text": "Over 46.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-47",
-            "contracts": 2299,
-            "notional_usd": 2299.42,
-            "trades": 39,
-            "first_trade_at": "2026-12-15T00:40:06Z",
-            "last_trade_at": "2026-12-15T01:09:37Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 28.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 27.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC28",
-            "contracts": 2273,
-            "notional_usd": 2272.83,
-            "trades": 16,
-            "first_trade_at": "2026-12-15T00:41:04Z",
-            "last_trade_at": "2026-12-15T01:08:37Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": -6.0,
-            "strike_total": null,
-            "strike_text": "Pittsburgh wins by over 5.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-PIT6",
-            "contracts": 2072,
-            "notional_usd": 2071.56,
-            "trades": 6,
-            "first_trade_at": "2026-12-15T00:44:00Z",
-            "last_trade_at": "2026-12-15T01:01:25Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 61.5,
-            "strike_text": "Over 61.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-62",
-            "contracts": 2000,
-            "notional_usd": 2000.15,
-            "trades": 9,
-            "first_trade_at": "2026-12-15T00:46:40Z",
-            "last_trade_at": "2026-12-15T01:09:04Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": -14.0,
-            "strike_total": null,
-            "strike_text": "Pittsburgh wins by over 13.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-PIT14",
-            "contracts": 1939,
-            "notional_usd": 1938.66,
-            "trades": 15,
-            "first_trade_at": "2026-12-15T00:48:36Z",
-            "last_trade_at": "2026-12-15T01:08:59Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 28.5,
-            "strike_text": "Over 28.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-29",
-            "contracts": 1781,
-            "notional_usd": 1781.38,
-            "trades": 29,
-            "first_trade_at": "2026-12-15T00:41:26Z",
-            "last_trade_at": "2026-12-15T01:09:34Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 2.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 1.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC2",
-            "contracts": 1779,
-            "notional_usd": 1779.13,
-            "trades": 26,
-            "first_trade_at": "2026-12-15T00:43:40Z",
-            "last_trade_at": "2026-12-15T01:07:26Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 22.5,
-            "strike_text": "Over 22.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-23",
-            "contracts": 1690,
-            "notional_usd": 1690.12,
-            "trades": 18,
-            "first_trade_at": "2026-12-15T00:41:07Z",
-            "last_trade_at": "2026-12-15T01:08:59Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": -4.0,
-            "strike_total": null,
-            "strike_text": "Pittsburgh wins by over 3.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-PIT4",
-            "contracts": 1634,
-            "notional_usd": 1633.74,
-            "trades": 16,
-            "first_trade_at": "2026-12-15T00:46:51Z",
-            "last_trade_at": "2026-12-15T01:09:59Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 49.5,
-            "strike_text": "Over 49.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-50",
-            "contracts": 1050,
-            "notional_usd": 1050.05,
-            "trades": 16,
-            "first_trade_at": "2026-12-15T00:41:22Z",
-            "last_trade_at": "2026-12-15T01:00:26Z"
-          },
-          {
-            "market": "totals",
-            "strike_home_margin": null,
-            "strike_total": 58.5,
-            "strike_text": "Over 58.5 points",
-            "ticker": "KXNFLTOTAL-26DEC14PITJAC-59",
-            "contracts": 865,
-            "notional_usd": 865.24,
-            "trades": 5,
-            "first_trade_at": "2026-12-15T00:52:45Z",
-            "last_trade_at": "2026-12-15T01:04:13Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 17.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 16.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC17",
-            "contracts": 579,
-            "notional_usd": 579.34,
-            "trades": 4,
-            "first_trade_at": "2026-12-15T00:40:44Z",
-            "last_trade_at": "2026-12-15T00:54:40Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": -5.0,
-            "strike_total": null,
-            "strike_text": "Pittsburgh wins by over 4.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-PIT5",
-            "contracts": 539,
-            "notional_usd": 538.72,
-            "trades": 4,
-            "first_trade_at": "2026-12-15T00:41:29Z",
-            "last_trade_at": "2026-12-15T01:09:50Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 18.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 17.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC18",
-            "contracts": 296,
-            "notional_usd": 296.46,
-            "trades": 7,
-            "first_trade_at": "2026-12-15T00:43:09Z",
-            "last_trade_at": "2026-12-15T01:00:29Z"
-          },
-          {
-            "market": "spreads",
-            "strike_home_margin": 24.0,
-            "strike_total": null,
-            "strike_text": "Jacksonville wins by over 23.5 points",
-            "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC24",
-            "contracts": 209,
-            "notional_usd": 209.08,
-            "trades": 4,
-            "first_trade_at": "2026-12-15T00:40:46Z",
-            "last_trade_at": "2026-12-15T00:58:58Z"
+            "strike_text": "New England",
+            "ticker": "KXNFLGAME-26DEC21NEKC-NE",
+            "contracts": 625,
+            "notional_usd": 625.49,
+            "trades": 12,
+            "first_trade_at": "2026-12-15T01:00:24Z",
+            "last_trade_at": "2026-12-15T01:19:24Z"
           }
         ]
       }
