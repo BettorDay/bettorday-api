@@ -56,7 +56,7 @@ const NFL = 'americanfootball_nfl';
 const TIERS = {
   '20k': { floor: 1000, board: { nfl: 1800, other: 1800 }, scores: 3600,
     event: { sports: [NFL], groups: ['detail'], share: true, ttl: 7200, perDay: 330, floor: 5000 } },
-  '100k': { floor: 3000, board: { nfl: 900, other: 1800 }, scores: 3600,
+  '100k': { floor: 3000, board: { nfl: 900, other: 1800 }, scores: 7200,
     event: { sports: [NFL], groups: ['detail', 'hub', 'hqprops'], share: true, ttl: 3600, perDay: 390, floor: 15000 } },
   '5m': { floor: 100000, board: { nfl: 110, other: 110 }, scores: 110,
     event: { sports: null, groups: null, share: false, ttl: 290, perDay: null, floor: 100000 } },
