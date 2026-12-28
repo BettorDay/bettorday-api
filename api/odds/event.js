@@ -90,8 +90,17 @@ export function marketsFor(s, group) {
   throw new BadRequest('group');
 }
 
+// TEMPORARY (20K plan, 2026-12-27): props, period lines and game popups are
+// off, because one popup can cost 30+ credits.  Restore = git revert.
+const EVENT_OFF = true;
+
 export default async function handler(req, res) {
   if (!getOnly(req, res)) return;
+  if (EVENT_OFF) {
+    res.setHeader('Access-Control-Allow-Origin', '*');
+    res.setHeader('Cache-Control', 'no-store');
+    return res.status(503).json({ error: 'paused' });
+  }
   try {
     const p = params(req, ['sport', 'id', 'group']);
     const s = sport(p);
@@ -103,7 +112,7 @@ export default async function handler(req, res) {
       bookmakers: BOOK_SETS.std.join(','),
     });
     cache(res, 300);
-    return send(res, trim(data));
+    return send(res, { as_of: new Date().toISOString(), data: trim(data) });
   } catch (err) {
     return fail(res, err);
   }

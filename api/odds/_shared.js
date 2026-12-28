@@ -11,6 +11,9 @@
 // bust the edge cache to run down the quota.  Cost is then capped per
 // endpoint by the cache window, however many members are viewing.
 
+import { gzipSync, gunzipSync } from 'node:zlib';
+import { getCache } from '@vercel/functions';
+
 const BASE = 'https://api.the-odds-api.com/v4';
 
 export const SPORTS = new Set([
@@ -41,7 +44,8 @@ class CreditFloor extends Error {}
 // Credits left, from the last upstream response this instance saw.  Below the
 // floor we stop calling and 503; the edge keeps serving what it has cached.
 let remaining = null;
-const FLOOR = Number(process.env.ODDS_CREDIT_FLOOR) || 100000;
+// TEMPORARY 1000 (20K plan, 2026-12-27; normally 100000).
+const FLOOR = Number(process.env.ODDS_CREDIT_FLOOR) || 1000;
 
 // Allows exactly the named parameters, each at most once.
 export function params(req, allowed) {
@@ -78,6 +82,32 @@ export async function upstream(path, qs) {
   return r.json();
 }
 
+// TEMPORARY (20K plan, 2026-12-27; restore = git revert this commit).
+// Serve one pull for `seconds`, whatever the deploy count.  The edge cache
+// starts empty on every deploy and the feeds deploy hundreds of times a day,
+// so s-maxage can't cap spend; the Runtime Cache outlives deploys.  `mem` backs
+// it up within an instance, so a cache fault can't turn into a pull per miss.
+// Values are gzipped to stay far below the cache's item size limit.
+// Returns {as_of, data} with as_of = when the lines were actually pulled.
+const mem = new Map();
+export async function pulled(name, seconds, load) {
+  const key = `odds20k:${name}`;
+  const fresh = hit => hit && Date.now() - Date.parse(hit.as_of) < seconds * 1000;
+  if (fresh(mem.get(key))) return mem.get(key);
+  const store = getCache();
+  try {
+    const z = await store.get(key);
+    const hit = z ? JSON.parse(gunzipSync(Buffer.from(z, 'base64')).toString()) : null;
+    if (fresh(hit)) { mem.set(key, hit); return hit; }
+  } catch (err) { console.error('odds cache read', err.message); }
+  const hit = { as_of: new Date().toISOString(), data: trim(await load()) };
+  mem.set(key, hit);
+  try {
+    await store.set(key, gzipSync(JSON.stringify(hit)).toString('base64'), { ttl: seconds, name: key });
+  } catch (err) { console.error('odds cache write', err.message); }
+  return hit;
+}
+
 // The upstream's own shape, minus deep links (`link`, `sid`).  The book set
 // is already applied upstream by the `bookmakers` parameter.
 export function trim(x) {
@@ -99,8 +129,8 @@ export function cache(res, seconds) {
 // Last check before anything leaves: no key, no vendor name.  `as_of` is when
 // this response was pulled; with the edge cache it can trail "now" by up to
 // the cache window, and the pages print it.
-export function send(res, data) {
-  const text = JSON.stringify({ as_of: new Date().toISOString(), data });
+export function send(res, { as_of, data }) {
+  const text = JSON.stringify({ as_of, data });
   const key = process.env.ODDS_API_KEY;
   const lower = text.toLowerCase();
   if (BANNED.some(w => lower.includes(w)) || (key && text.includes(key))) {
