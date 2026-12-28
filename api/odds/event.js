@@ -8,10 +8,12 @@
 //   hub                         nfl/ncaaf hubs, "All Books" + "Player Props"
 //   hqprops                     web-nfl-hq/web-cfb-hq, per-game player props
 // Returns {as_of, data}: the upstream event object (deep links dropped).
-// Edge-cached 5 minutes.  Cost per miss: the number of markets the upstream
-// returns for the game.
+// Which sports and groups are on, how long a pull is served and the daily
+// credit budget come from the plan tier (TIERS in _shared.js); anything off or
+// over budget is a 503 `paused`.  Cost per pull: the number of markets the
+// upstream returns for the game.
 
-import { params, sport, upstream, trim, cache, send, fail, getOnly, BadRequest, BOOK_SETS } from './_shared.js';
+import { params, sport, upstream, pulled, guardedPull, PLAN, cache, send, fail, getOnly, BadRequest, Paused, BOOK_SETS } from './_shared.js';
 
 const CORE = ['h2h', 'spreads', 'totals'];
 
@@ -90,29 +92,35 @@ export function marketsFor(s, group) {
   throw new BadRequest('group');
 }
 
-// TEMPORARY (20K plan, 2026-12-27): props, period lines and game popups are
-// off, because one popup can cost 30+ credits.  Restore = git revert.
-const EVENT_OFF = true;
+// Which markets one pull buys for this request.  With `share`, one pull per
+// game covers every enabled group, so a second page or a repeat click is free.
+export function marketsToPull(s, group) {
+  const { groups, share } = PLAN.event;
+  if (!share) return marketsFor(s, group);
+  return [...new Set(groups.flatMap(g => marketsFor(s, g)))];
+}
 
 export default async function handler(req, res) {
   if (!getOnly(req, res)) return;
-  if (EVENT_OFF) {
-    res.setHeader('Access-Control-Allow-Origin', '*');
-    res.setHeader('Cache-Control', 'no-store');
-    return res.status(503).json({ error: 'paused' });
-  }
   try {
     const p = params(req, ['sport', 'id', 'group']);
     const s = sport(p);
     if (!/^[a-f0-9]{32}$/.test(p.id || '')) throw new BadRequest('id');
-    const markets = marketsFor(s, p.group || '');
-    const data = await upstream(`/sports/${s}/events/${p.id}/odds`, {
-      markets: markets.join(','),
-      oddsFormat: 'american',
-      bookmakers: BOOK_SETS.std.join(','),
-    });
-    cache(res, 300);
-    return send(res, { as_of: new Date().toISOString(), data: trim(data) });
+    const group = p.group || '';
+    const wanted = new Set(marketsFor(s, group));
+    const { sports, groups, share, ttl } = PLAN.event;
+    if ((sports && !sports.includes(s)) || (groups && !groups.includes(group))) throw new Paused();
+    const markets = marketsToPull(s, group);
+    const hit = await pulled(`event:${s}:${p.id}:${share ? 'all' : group}`, ttl, () => guardedPull(markets.length, onCost =>
+      upstream(`/sports/${s}/events/${p.id}/odds`, {
+        markets: markets.join(','),
+        oddsFormat: 'american',
+        bookmakers: BOOK_SETS.std.join(','),
+      }, onCost)));
+    const data = { ...hit.data, bookmakers: (hit.data.bookmakers || []).map(b =>
+      ({ ...b, markets: (b.markets || []).filter(m => wanted.has(m.key)) })).filter(b => b.markets.length) };
+    cache(res, Math.min(300, ttl));
+    return send(res, { as_of: hit.as_of, data });
   } catch (err) {
     return fail(res, err);
   }

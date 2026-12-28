@@ -39,13 +39,35 @@ const BANNED = ['the-odds-api', 'odds-api', 'apikey'];
 export class NotConfigured extends Error {}
 export class BadRequest extends Error {}
 export class NotFound extends Error {}
+export class Paused extends Error {}
 class CreditFloor extends Error {}
+
+// ---- Odds API plan tier ----------------------------------------------------
+// To change plans, change TIER and push; nothing else here moves.  What each
+// tier buys and why: bettorday-line-archive HANDOFF, "ODDS API PLAN TIERS".
+//   floor      stop every pull below this many credits left
+//   board      seconds one board pull is served, NFL / every other sport
+//   scores     seconds one scores pull is served
+//   event      per-game markets: which sports and groups, seconds one pull is
+//              served, credits a day (null = no cap) and its own, higher floor.
+//              share: one pull per game covers all the enabled groups.
+const TIER = '20k';
+const NFL = 'americanfootball_nfl';
+const TIERS = {
+  '20k': { floor: 1000, board: { nfl: 1800, other: 1800 }, scores: 3600,
+    event: { sports: [NFL], groups: ['detail'], share: true, ttl: 7200, perDay: 330, floor: 5000 } },
+  '100k': { floor: 3000, board: { nfl: 900, other: 1800 }, scores: 3600,
+    event: { sports: [NFL], groups: ['detail', 'hub', 'hqprops'], share: true, ttl: 3600, perDay: 390, floor: 15000 } },
+  '5m': { floor: 100000, board: { nfl: 110, other: 110 }, scores: 110,
+    event: { sports: null, groups: null, share: false, ttl: 290, perDay: null, floor: 100000 } },
+};
+export const PLAN = TIERS[process.env.ODDS_TIER_TEST || TIER];
+export const boardTtl = s => (s === NFL ? PLAN.board.nfl : PLAN.board.other);
 
 // Credits left, from the last upstream response this instance saw.  Below the
 // floor we stop calling and 503; the edge keeps serving what it has cached.
 let remaining = null;
-// TEMPORARY 1000 (20K plan, 2026-12-27; normally 100000).
-const FLOOR = Number(process.env.ODDS_CREDIT_FLOOR) || 1000;
+const FLOOR = Number(process.env.ODDS_CREDIT_FLOOR) || PLAN.floor;
 
 // Allows exactly the named parameters, each at most once.
 export function params(req, allowed) {
@@ -70,19 +92,19 @@ export function books(p) {
   return BOOK_SETS[set];
 }
 
-export async function upstream(path, qs) {
+export async function upstream(path, qs, onCost) {
   const key = process.env.ODDS_API_KEY;
   if (!key) throw new NotConfigured();
   if (remaining !== null && remaining < FLOOR) throw new CreditFloor();
   const r = await fetch(BASE + path + '?' + new URLSearchParams({ ...qs, apiKey: key }));
   const left = Number(r.headers.get('x-requests-remaining'));
   if (Number.isFinite(left) && r.headers.get('x-requests-remaining') !== null) remaining = left;
+  if (onCost) onCost(Number(r.headers.get('x-requests-last')) || 0);
   if (r.status === 404) throw new NotFound();
   if (!r.ok) throw new Error(`upstream ${r.status}`);
   return r.json();
 }
 
-// TEMPORARY (20K plan, 2026-12-27; restore = git revert this commit).
 // Serve one pull for `seconds`, whatever the deploy count.  The edge cache
 // starts empty on every deploy and the feeds deploy hundreds of times a day,
 // so s-maxage can't cap spend; the Runtime Cache outlives deploys.  `mem` backs
@@ -91,7 +113,7 @@ export async function upstream(path, qs) {
 // Returns {as_of, data} with as_of = when the lines were actually pulled.
 const mem = new Map();
 export async function pulled(name, seconds, load) {
-  const key = `odds20k:${name}`;
+  const key = `oddsplan:${name}`;
   const fresh = hit => hit && Date.now() - Date.parse(hit.as_of) < seconds * 1000;
   if (fresh(mem.get(key))) return mem.get(key);
   const store = getCache();
@@ -106,6 +128,34 @@ export async function pulled(name, seconds, load) {
     await store.set(key, gzipSync(JSON.stringify(hit)).toString('base64'), { ttl: seconds, name: key });
   } catch (err) { console.error('odds cache write', err.message); }
   return hit;
+}
+
+// The guard on per-game pulls.  Before paying: ask the upstream's free /sports
+// call what is really left, then book the worst case against today's budget;
+// afterwards the booking is corrected to what the pull cost.  If the count
+// can't be read or written we don't pull: this fails closed.  Two instances
+// racing can overshoot by a pull or so; the floor is what protects the plan.
+export async function guardedPull(worst, pull) {
+  const { perDay, floor } = PLAN.event;
+  await upstream('/sports/', {});
+  if (remaining === null || remaining - worst < floor) throw new Paused();
+  if (perDay === null) return pull(() => {});
+  const store = getCache();
+  const day = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+  const key = `oddsplan:event-spend:${day}`;
+  const book = async delta => {
+    const spent = Number(await store.get(key)) || 0;
+    if (delta > 0 && spent + delta > perDay) throw new Paused();
+    await store.set(key, spent + delta, { ttl: 93600, name: key });
+  };
+  try { await book(worst); } catch (err) {
+    if (!(err instanceof Paused)) console.error('odds budget', err.message);
+    throw new Paused();
+  }
+  let cost = 0;
+  try { return await pull(c => { cost = c; }); } finally {
+    if (cost !== worst) await book(cost - worst).catch(err => console.error('odds budget', err.message));
+  }
 }
 
 // The upstream's own shape, minus deep links (`link`, `sid`).  The book set
@@ -149,6 +199,7 @@ export function fail(res, err) {
   if (err instanceof BadRequest) return res.status(400).json({ error: 'bad_request', detail: err.message });
   if (err instanceof NotConfigured) return res.status(503).json({ error: 'not_configured' });
   if (err instanceof CreditFloor) return res.status(503).json({ error: 'credit_floor' });
+  if (err instanceof Paused) return res.status(503).json({ error: 'paused' });
   if (err instanceof NotFound) return res.status(404).json({ error: 'not_found' });
   return res.status(502).json({ error: 'upstream_unavailable' });
 }
