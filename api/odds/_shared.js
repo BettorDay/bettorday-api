@@ -51,7 +51,7 @@ class CreditFloor extends Error {}
 //   event      per-game markets: which sports and groups, seconds one pull is
 //              served, credits a day (null = no cap) and its own, higher floor.
 //              share: one pull per game covers all the enabled groups.
-const TIER = '100k';
+const TIER = '5m';
 const NFL = 'americanfootball_nfl';
 const TIERS = {
   '20k': { floor: 1000, board: { nfl: 1800, other: 1800 }, scores: 3600,
